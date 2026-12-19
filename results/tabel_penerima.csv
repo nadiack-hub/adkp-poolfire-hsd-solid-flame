@@ -1,0 +1,8 @@
+No,Penerima,Jenis,Jarak dari tepi pool (m),Transmisivitas,q vertikal (kW/m2),q maks (kW/m2),Kategori,P fatalitas 30 s
+1,Tangki HSD tetangga (dinding sisi downwind),peralatan,16.8,0.834,9.32,12.7,"12,5 - 37,5",
+2,Tangki HSD tetangga (dinding sisi crosswind),peralatan,21.8,0.735,4.07,4.19,"4 - 12,5",
+3,Stasiun pompa HSD (sisi upwind),personel,16.8,0.719,2.74,2.81,< 4,0.0
+4,Gedung kontrol (sisi upwind),personel,70.0,0.657,0.62,0.63,< 4,0.0
+5,Switchyard / GITET 500 kV,peralatan,76.9,0.67,1.12,1.13,< 4,
+6,Blok pembangkit (bangunan utama),peralatan,109.4,0.647,0.55,0.55,< 4,
+7,Permukiman terdekat,masyarakat,205.0,0.608,0.15,0.15,< 4,0.0

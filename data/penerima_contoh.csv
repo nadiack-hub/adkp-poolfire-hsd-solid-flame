@@ -1,0 +1,8 @@
+id,nama,x_m,y_m,z_m,jenis
+1,Tangki HSD tetangga (dinding sisi downwind),45,0,6.0,peralatan
+2,Tangki HSD tetangga (dinding sisi crosswind),0,50,6.0,peralatan
+3,Stasiun pompa HSD (sisi upwind),-45,0,1.5,personel
+4,Gedung kontrol (sisi upwind),-95,25,1.5,personel
+5,Switchyard / GITET 500 kV,95,-45,8.0,peralatan
+6,Blok pembangkit (bangunan utama),130,45,10.0,peralatan
+7,Permukiman terdekat,200,-120,1.5,masyarakat

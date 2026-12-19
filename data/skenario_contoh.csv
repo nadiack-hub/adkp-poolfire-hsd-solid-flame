@@ -1,0 +1,14 @@
+parameter,nilai,satuan,keterangan
+bund_L,50,m,Panjang bund (hipotetis)
+bund_W,50,m,Lebar bund (hipotetis); kasus terburuk seluruh bund terbakar
+wind,3.0,m/s,Kecepatan angin pada ketinggian ~10 m
+wind_to_deg,0,derajat,Arah angin MENUJU (0 = ke timur atau +x; 90 = ke utara atau +y)
+T_C,30,derajat C,Suhu udara
+RH,0.75,-,Kelembapan relatif (0-1)
+sep_method,mudan_croce,-,Metode SEP: mudan_croce atau fraction
+rad_fraction,0.15,-,Fraksi radiasi (dipakai bila sep_method = fraction)
+dHc,44.4,MJ/kg,Kalor pembakaran HSD (verifikasi ke sumber)
+m_inf,0.045,kg/m2.s,Mass burning flux pool tak hingga (Babrauskas)
+k_beta,2.1,1/m,Konstanta k*beta (Babrauskas)
+rho_vap,4.4,kg/m3,Densitas uap pada titik didih (untuk u*) - asumsi
+t_paparan,30,detik,Durasi paparan manusia untuk probit
